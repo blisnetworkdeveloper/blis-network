@@ -1,0 +1,31 @@
+---
+const { current } = Astro.props;
+const links = [
+  ['index', 'Home'], ['about', 'About'], ['services', 'Services'],
+  ['portfolio', 'Portfolio'], ['testimonials', 'Testimonials'], ['blog', 'Blog'],
+  ['contact', 'Contact'],
+];
+const active = current.startsWith('blog-') ? 'blog' : current;
+---
+<a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="navbar dark-nav" id="main-nav" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/images/logo.jpeg" alt="" width="800" height="800" />
+      <span class="nav-logo-text">BLIS Network</span>
+    </a>
+    <div class="nav-links">
+      {links.map(([href, label]) => <a href={`${href}.html`} class:list={[active === href && 'active']} aria-current={active === href ? 'page' : undefined}>{label}</a>)}
+      <a href="consult.html" class="nav-cta" aria-current={active === 'consult' ? 'page' : undefined}>Book a Consultation</a>
+    </div>
+  </div>
+</nav>
+<details class="mobile-navigation" id="mobile-navigation">
+  <summary class="nav-toggle" aria-label="Toggle menu" aria-controls="mobile-menu" id="nav-toggle">
+    <span></span><span></span><span></span>
+  </summary>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    {links.map(([href, label]) => <a href={`${href}.html`}>{label}</a>)}
+    <a href="consult.html" class="text-[#e8c96c]">Book a Consultation</a>
+  </nav>
+</details>

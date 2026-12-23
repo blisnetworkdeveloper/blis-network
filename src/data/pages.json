@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "about",
+    "title": "About Us — BLIS Network | Our Story & Core Leadership",
+    "description": "Learn about BLIS Network's founding story, our core values of Excellence, Innovation, Growth, Integrity, and Impact, and meet our CEO Newton King.",
+    "ogTitle": "About Us | BLIS Network",
+    "ogDescription": "Founded in 2021, BLIS Network is Lagos's leading business strategy and digital growth agency.",
+    "styles": ""
+  },
+  {
+    "slug": "blog-b2b-brand-scaling",
+    "title": "How to Scale a B2B Brand in Nigeria � BLIS Network Blog",
+    "description": "How to scale your B2B brand in Nigeria using proven digital strategy, account-based marketing, and executive brand positioning � insights from BLIS Network.",
+    "ogTitle": "How to Scale a B2B Brand in Nigeria | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero {\n      background: var(--obsidian); padding: 180px 0 80px;\n      position: relative; overflow: hidden;\n    }\n    .blog-article-hero::before {\n      content:''; position:absolute; inset:0;\n      background: radial-gradient(ellipse 70% 80% at 50% 30%, rgba(201,168,76,0.1) 0%, transparent 70%);\n    }\n    .blog-article-hero .container { position:relative; z-index:2; }\n    .blog-content { max-width: 820px; margin: 0 auto; padding: var(--section-pad) 28px; }\n    .blog-content h2 { font-size: 1.8rem; margin: 40px 0 16px; }\n    .blog-content h3 { font-size: 1.3rem; margin: 32px 0 12px; color: var(--gold); }\n    .blog-content p  { font-size: 1.05rem; line-height: 1.9; color: var(--text-mid); margin-bottom: 22px; }\n    .blog-content ul { padding-left: 24px; margin-bottom: 22px; }\n    .blog-content ul li { font-size: 1rem; line-height: 1.8; color: var(--text-mid); margin-bottom: 8px; list-style: disc; }\n    .blog-content strong { color: var(--text-dark); }\n    .blog-content blockquote {\n      border-left: 4px solid var(--gold); padding: 16px 28px;\n      background: var(--ivory-warm); border-radius: 0 12px 12px 0;\n      margin: 32px 0; font-style: italic; font-size: 1.1rem;\n      color: var(--text-dark); line-height: 1.7;\n    }\n    .blog-cta-box {\n      background: var(--obsidian); border: 1px solid var(--gold-border);\n      border-radius: var(--r-lg); padding: 40px; text-align: center; margin-top: 60px;\n    }\n    .blog-cta-box h3 { color: #fff; margin-bottom: 12px; }\n    .blog-cta-box p  { color: rgba(255,255,255,0.5); margin-bottom: 28px; }\n  </style>"
+  },
+  {
+    "slug": "blog-digital-marketing-blueprint",
+    "title": "The Digital Marketing Growth Blueprint for Nigerian SMEs � BLIS Network Blog",
+    "description": "A step-by-step digital marketing blueprint for Nigerian small and medium enterprises � covering SEO, social media, content strategy, and advertising ROI frameworks.",
+    "ogTitle": "The Digital Marketing Growth Blueprint for Nigerian SMEs | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero{background:var(--obsidian);padding:180px 0 80px;position:relative;overflow:hidden;}\n    .blog-article-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 30%,rgba(201,168,76,0.1) 0%,transparent 70%);}\n    .blog-article-hero .container{position:relative;z-index:2;}\n    .blog-content{max-width:820px;margin:0 auto;padding:var(--section-pad) 28px;}\n    .blog-content h2{font-size:1.8rem;margin:40px 0 16px;}\n    .blog-content h3{font-size:1.3rem;margin:32px 0 12px;color:var(--gold);}\n    .blog-content p{font-size:1.05rem;line-height:1.9;color:var(--text-mid);margin-bottom:22px;}\n    .blog-content ul{padding-left:24px;margin-bottom:22px;}\n    .blog-content ul li{font-size:1rem;line-height:1.8;color:var(--text-mid);margin-bottom:8px;list-style:disc;}\n    .blog-content strong{color:var(--text-dark);}\n    .blog-content blockquote{border-left:4px solid var(--gold);padding:16px 28px;background:var(--ivory-warm);border-radius:0 12px 12px 0;margin:32px 0;font-style:italic;font-size:1.1rem;color:var(--text-dark);line-height:1.7;}\n    .blog-cta-box{background:var(--obsidian);border:1px solid var(--gold-border);border-radius:var(--r-lg);padding:40px;text-align:center;margin-top:60px;}\n    .blog-cta-box h3{color:#fff;margin-bottom:12px;}\n    .blog-cta-box p{color:rgba(255,255,255,0.5);margin-bottom:28px;}\n  </style>"
+  },
+  {
+    "slug": "blog-real-estate-leads-nigeria",
+    "title": "How to Generate High-Quality Real Estate Leads in Nigeria Using Digital Marketing � BLIS Network Blog",
+    "description": "Proven digital lead generation strategies for Nigerian real estate companies � including Facebook Ads, Google campaigns, landing page optimization, and WhatsApp follow-up systems.",
+    "ogTitle": "How to Generate High-Quality Real Estate Leads in Nigeria Using Digital Marketing | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero{background:var(--obsidian);padding:180px 0 80px;position:relative;overflow:hidden;}\n    .blog-article-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 30%,rgba(201,168,76,0.1) 0%,transparent 70%);}\n    .blog-article-hero .container{position:relative;z-index:2;}\n    .blog-content{max-width:820px;margin:0 auto;padding:var(--section-pad) 28px;}\n    .blog-content h2{font-size:1.8rem;margin:40px 0 16px;}\n    .blog-content h3{font-size:1.3rem;margin:32px 0 12px;color:var(--gold);}\n    .blog-content p{font-size:1.05rem;line-height:1.9;color:var(--text-mid);margin-bottom:22px;}\n    .blog-content ul{padding-left:24px;margin-bottom:22px;}\n    .blog-content ul li{font-size:1rem;line-height:1.8;color:var(--text-mid);margin-bottom:8px;list-style:disc;}\n    .blog-content strong{color:var(--text-dark);}\n    .blog-content blockquote{border-left:4px solid var(--gold);padding:16px 28px;background:var(--ivory-warm);border-radius:0 12px 12px 0;margin:32px 0;font-style:italic;font-size:1.1rem;color:var(--text-dark);line-height:1.7;}\n    .blog-cta-box{background:var(--obsidian);border:1px solid var(--gold-border);border-radius:var(--r-lg);padding:40px;text-align:center;margin-top:60px;}\n    .blog-cta-box h3{color:#fff;margin-bottom:12px;}\n    .blog-cta-box p{color:rgba(255,255,255,0.5);margin-bottom:28px;}\n  </style>"
+  },
+  {
+    "slug": "blog-seo-vs-sem-nigeria",
+    "title": "SEO vs SEM: Which Should Nigerian Businesses Invest in First? � BLIS Network Blog",
+    "description": "A data-driven comparison of SEO and SEM for Nigerian businesses. Understand when to invest in organic search versus paid search advertising for maximum ROI.",
+    "ogTitle": "SEO vs SEM: Which Should Nigerian Businesses Invest in First? | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero{background:var(--obsidian);padding:180px 0 80px;position:relative;overflow:hidden;}\n    .blog-article-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 30%,rgba(201,168,76,0.1) 0%,transparent 70%);}\n    .blog-article-hero .container{position:relative;z-index:2;}\n    .blog-content{max-width:820px;margin:0 auto;padding:var(--section-pad) 28px;}\n    .blog-content h2{font-size:1.8rem;margin:40px 0 16px;}\n    .blog-content h3{font-size:1.3rem;margin:32px 0 12px;color:var(--gold);}\n    .blog-content p{font-size:1.05rem;line-height:1.9;color:var(--text-mid);margin-bottom:22px;}\n    .blog-content ul{padding-left:24px;margin-bottom:22px;}\n    .blog-content ul li{font-size:1rem;line-height:1.8;color:var(--text-mid);margin-bottom:8px;list-style:disc;}\n    .blog-content strong{color:var(--text-dark);}\n    .blog-content blockquote{border-left:4px solid var(--gold);padding:16px 28px;background:var(--ivory-warm);border-radius:0 12px 12px 0;margin:32px 0;font-style:italic;font-size:1.1rem;color:var(--text-dark);line-height:1.7;}\n    .blog-cta-box{background:var(--obsidian);border:1px solid var(--gold-border);border-radius:var(--r-lg);padding:40px;text-align:center;margin-top:60px;}\n    .blog-cta-box h3{color:#fff;margin-bottom:12px;}\n    .blog-cta-box p{color:rgba(255,255,255,0.5);margin-bottom:28px;}\n  </style>"
+  },
+  {
+    "slug": "blog-social-media-branding-nigeria",
+    "title": "Social Media Branding: How Nigerian Businesses Can Stand Out Online � BLIS Network Blog",
+    "description": "Practical social media branding strategies for Nigerian businesses � covering content strategy, visual identity, audience growth, and converting followers into paying customers.",
+    "ogTitle": "Social Media Branding: How Nigerian Businesses Can Stand Out Online | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero{background:var(--obsidian);padding:180px 0 80px;position:relative;overflow:hidden;}\n    .blog-article-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 30%,rgba(201,168,76,0.1) 0%,transparent 70%);}\n    .blog-article-hero .container{position:relative;z-index:2;}\n    .blog-content{max-width:820px;margin:0 auto;padding:var(--section-pad) 28px;}\n    .blog-content h2{font-size:1.8rem;margin:40px 0 16px;}\n    .blog-content h3{font-size:1.3rem;margin:32px 0 12px;color:var(--gold);}\n    .blog-content p{font-size:1.05rem;line-height:1.9;color:var(--text-mid);margin-bottom:22px;}\n    .blog-content ul{padding-left:24px;margin-bottom:22px;}\n    .blog-content ul li{font-size:1rem;line-height:1.8;color:var(--text-mid);margin-bottom:8px;list-style:disc;}\n    .blog-content strong{color:var(--text-dark);}\n    .blog-content blockquote{border-left:4px solid var(--gold);padding:16px 28px;background:var(--ivory-warm);border-radius:0 12px 12px 0;margin:32px 0;font-style:italic;font-size:1.1rem;color:var(--text-dark);line-height:1.7;}\n    .blog-cta-box{background:var(--obsidian);border:1px solid var(--gold-border);border-radius:var(--r-lg);padding:40px;text-align:center;margin-top:60px;}\n    .blog-cta-box h3{color:#fff;margin-bottom:12px;}\n    .blog-cta-box p{color:rgba(255,255,255,0.5);margin-bottom:28px;}\n  </style>"
+  },
+  {
+    "slug": "blog-web-platform-ecommerce",
+    "title": "Why Your Business Website is Losing You Customers (And How to Fix It) � BLIS Network Blog",
+    "description": "Discover the most common website mistakes that cost Nigerian businesses sales every day � and the precise technical and design fixes that convert visitors into paying customers.",
+    "ogTitle": "Why Your Business Website is Losing You Customers (And How to Fix It) | BLIS Network Blog",
+    "ogDescription": "",
+    "styles": "<style>\n    .blog-article-hero{background:var(--obsidian);padding:180px 0 80px;position:relative;overflow:hidden;}\n    .blog-article-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 30%,rgba(201,168,76,0.1) 0%,transparent 70%);}\n    .blog-article-hero .container{position:relative;z-index:2;}\n    .blog-content{max-width:820px;margin:0 auto;padding:var(--section-pad) 28px;}\n    .blog-content h2{font-size:1.8rem;margin:40px 0 16px;}\n    .blog-content h3{font-size:1.3rem;margin:32px 0 12px;color:var(--gold);}\n    .blog-content p{font-size:1.05rem;line-height:1.9;color:var(--text-mid);margin-bottom:22px;}\n    .blog-content ul{padding-left:24px;margin-bottom:22px;}\n    .blog-content ul li{font-size:1rem;line-height:1.8;color:var(--text-mid);margin-bottom:8px;list-style:disc;}\n    .blog-content strong{color:var(--text-dark);}\n    .blog-content blockquote{border-left:4px solid var(--gold);padding:16px 28px;background:var(--ivory-warm);border-radius:0 12px 12px 0;margin:32px 0;font-style:italic;font-size:1.1rem;color:var(--text-dark);line-height:1.7;}\n    .blog-cta-box{background:var(--obsidian);border:1px solid var(--gold-border);border-radius:var(--r-lg);padding:40px;text-align:center;margin-top:60px;}\n    .blog-cta-box h3{color:#fff;margin-bottom:12px;}\n    .blog-cta-box p{color:rgba(255,255,255,0.5);margin-bottom:28px;}\n  </style>"
+  },
+  {
+    "slug": "blog",
+    "title": "Blog & News � BLIS Network | Insights for Growth",
+    "description": "Stay updated with the latest digital marketing insights, business scaling strategies, SEO campaigns, and technology trends from BLIS Network.",
+    "ogTitle": "Our Blog | BLIS Network",
+    "ogDescription": "Actionable guides, advertising best practices, and expert growth advice to help you scale your business systems.",
+    "styles": ""
+  },
+  {
+    "slug": "consult",
+    "title": "Book a Consultation — BLIS Network | Strategic Business Sessions",
+    "description": "Book a one-on-one strategy consultation session with Newton King, CEO of BLIS Network. $100 per session — tailored for serious brands ready to grow.",
+    "ogTitle": "Book a Strategy Consultation | BLIS Network",
+    "ogDescription": "One-on-one business strategy consultation with Newton King. Map out your marketing funnel, brand architecture, and growth roadmap — $100 per session.",
+    "styles": "<style>\n    .pricing-card-grid {\n      display: grid;\n      grid-template-columns: 1fr auto;\n      gap: 40px;\n      align-items: center;\n    }\n    @media (max-width: 640px) {\n      .pricing-card-grid {\n        grid-template-columns: 1fr;\n        gap: 28px;\n      }\n      .price-badge-col {\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n      }\n      .price-badge-col p {\n        text-align: center;\n        max-width: 100% !important;\n      }\n      .pricing-outer-card {\n        padding: 36px 24px !important;\n      }\n    }\n  </style>"
+  },
+  {
+    "slug": "contact",
+    "title": "Contact Us — BLIS Network | Get in Touch",
+    "description": "Contact BLIS Network for professional business strategy consulting, SEO campaigns, lead generation, or custom web development in Magodo, Lagos.",
+    "ogTitle": "Contact Us | BLIS Network",
+    "ogDescription": "Reach our Magodo team at No 60, CMD Road. Call +234 813 785 5070 or message us on WhatsApp.",
+    "styles": ""
+  },
+  {
+    "slug": "index",
+    "title": "BLIS Network | We Help Grow Brands, Businesses, Companies and Organizations",
+    "description": "BLIS Network — Lagos's premier business strategy and digital growth agency. Empowering brands, businesses, companies, and organizations to scale.",
+    "ogTitle": "BLIS Network | We Help Grow Brands, Businesses, Companies and Organizations",
+    "ogDescription": "Transforming businesses with custom web and e-commerce platforms, strategic digital advertising, and growth coaching.",
+    "styles": ""
+  },
+  {
+    "slug": "portfolio",
+    "title": "Portfolio � BLIS Network | Case Studies & Impact",
+    "description": "Explore BLIS Network's portfolio of successful digital campaigns, brand strategies, lead generation funnels, and web development projects.",
+    "ogTitle": "Our Portfolio | BLIS Network",
+    "ogDescription": "Case studies detailing brand positioning, lead engines, e-commerce builds, and custom mobile platforms built for market growth.",
+    "styles": ""
+  },
+  {
+    "slug": "services",
+    "title": "Services � BLIS Network | 18+ Growth & Digital Solutions",
+    "description": "Explore BLIS Network's comprehensive suite of 18+ services spanning business strategy, digital marketing, advertising campaigns, and technology development.",
+    "ogTitle": "Our Services | BLIS Network",
+    "ogDescription": "Search Engine Optimization, Lead Generation, Web/App Development, Social Media Management, and Corporate Brand Strategy.",
+    "styles": ""
+  },
+  {
+    "slug": "testimonials",
+    "title": "Testimonials � BLIS Network | Client Success Stories",
+    "description": "Read reviews and testimonials from corporate partners like PWAN, Sahara Energy, Richmond Cargo, and others who trust BLIS Network.",
+    "ogTitle": "Testimonials | BLIS Network",
+    "ogDescription": "What corporate leaders say about BLIS Network's digital strategy, web development, and digital marketing services.",
+    "styles": "<style>\n    .grid-testi {\n      display: grid;\n      grid-template-columns: repeat(2, 1fr);\n      gap: 32px;\n    }\n    @media (max-width: 768px) {\n      .grid-testi { grid-template-columns: 1fr; }\n    }\n  </style>"
+  }
+]

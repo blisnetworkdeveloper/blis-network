@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "./legacy.css";
+
+.fade-up, .fade-left, .fade-right, .fade-in, .scale-in, .stagger-children > * {
+	opacity: 1;
+	transform: none;
+}
+#main-content .motion-pending { opacity: 0.25; transform: translate3d(0, 24px, 0); }
+#main-content .motion-pending:focus-within { opacity: 1; transform: none; }
+.stat-num { font-variant-numeric: tabular-nums; }
+.skip-link { position: fixed; top: 8px; left: 8px; z-index: 10001; padding: 10px 16px; background: #fff; color: #08121c; transform: translateY(-150%); }
+.skip-link:focus { transform: translateY(0); }
+:focus-visible { outline: 3px solid #d6aa35; outline-offset: 3px; }
+.form-group :is(input, select, textarea):focus-visible { outline: 3px solid #d6aa35; outline-offset: 3px; }
+.mobile-navigation { display: none; }
+.mobile-navigation[open] .mobile-menu { display: flex; opacity: 1; justify-content: flex-start; gap: 20px; overflow-y: auto; padding: 100px 24px 32px; }
+.mobile-navigation .mobile-menu a { font-size: 1.5rem; }
+.mobile-navigation .nav-toggle { display: flex; position: fixed; top: 24px; right: 20px; z-index: 1002; width: 44px; height: 44px; align-items: center; justify-content: center; list-style: none; }
+.mobile-navigation .nav-toggle::-webkit-details-marker { display: none; }
+.mobile-navigation .nav-toggle span { background: white; }
+.mobile-navigation[open] .nav-toggle span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.mobile-navigation[open] .nav-toggle span:nth-child(2) { opacity: 0; }
+.mobile-navigation[open] .nav-toggle span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+.hero-sub { color: rgba(255,255,255,0.78); }
+.marquee-track { animation: none; width: 100%; flex-wrap: wrap; justify-content: center; }
+.marquee-track [aria-hidden="true"] { display: none; }
+.form-notice { margin-top: 16px; font-size: 0.875rem; line-height: 1.6; }
+.form-notice a { text-decoration: underline; }
+.testi-dot { width: 44px; height: 44px; padding: 17px; background-clip: content-box; }
+@media (max-width: 1024px) {
+	.nav-links { display: none; }
+	.mobile-navigation { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	.wa-float, .hero-float, .hero-scroll-cue::before, .map-pin-anim, .map-pin-shadow { animation: none !important; }
+	.testi-track { transition: none; }
+}

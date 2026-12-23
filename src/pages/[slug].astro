@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import pages from '../data/pages.json';
+
+export function getStaticPaths() {
+  const contents = import.meta.glob('../content/*.html', { eager: true, query: '?raw', import: 'default' });
+  return pages.filter(page => page.slug !== 'index').map(page => ({
+    params: { slug: page.slug },
+    props: { page, content: contents[`../content/${page.slug}.html`] },
+  }));
+}
+const { page, content } = Astro.props;
+---
+<BaseLayout page={page} content={content} />

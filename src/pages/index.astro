@@ -1,0 +1,7 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import pages from '../data/pages.json';
+import content from '../content/index.html?raw';
+const page = pages.find(item => item.slug === 'index');
+---
+<BaseLayout page={page} content={content} />
