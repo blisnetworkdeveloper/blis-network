@@ -21,4 +21,10 @@ Install Playwright's browser with `npx playwright install chromium`, then run `n
 
 Page content is in `src/content/`, page metadata is in `src/data/pages.json`, and the shared navigation and layout are in `src/components/` and `src/layouts/`. The one-time migration script reads the original site and overwrites these migrated content files; do not rerun it after editing content unless overwriting those changes is intended.
 
-Forms hand inquiries to WhatsApp; they do not store submissions or confirm that messages were sent. Configure the production domain, canonical URLs, sitemap, hosting cache headers, and any redirects after the hosting details are confirmed. The existing source contains corrupted characters that require editorial review. A privacy policy and captions for the testimonial video must be supplied before launch.
+Forms hand inquiries to WhatsApp; they do not store submissions or confirm that messages were sent. The existing source contains corrupted characters that require editorial review. A privacy policy and captions for the testimonial video must be supplied before launch.
+
+## GitHub Pages
+
+The deployment workflow builds the site on pushes to `main`. A repository administrator must enable GitHub Pages with **GitHub Actions** as the source and configure `blisnetwork.com` as the custom domain. The repository's GitHub plan must support Pages for its visibility. Do not change the domain's existing DNS until the Pages site is configured and the migration is ready; the domain currently serves a live website.
+
+After configuring Pages, set the domain's Cloudflare DNS records to GitHub Pages and verify HTTPS. Configure canonical URLs, a sitemap, and any required redirects before launch.
